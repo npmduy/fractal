@@ -1,1 +1,1 @@
-# fractal
+# Fractal: Koch curve
